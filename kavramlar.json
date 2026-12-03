@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Web tarayıcısı ile sunucu arasında veri ve web sayfalarının nasıl iletileceğini belirleyen temel iletişim kuralıdır.",
+    "ornek": "Bir siteye girdiğimizde tarayıcımız sunucuya HTTP isteği gönderir ve sunucu da sayfayı geri yollar."
+  },
+  {
+    "id": 2,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "İnternet üzerindeki herhangi bir web sayfasının, dosyanın veya kaynağın tam konumunu gösteren benzersiz adrestir.",
+    "ornek": "Tarayıcının adres çubuğuna yazdığımız https://bozok.edu.tr adresi bir URL örneğidir."
+  },
+  {
+    "id": 3,
+    "terim": "IP",
+    "ingilizce": "Internet Protocol Address",
+    "hafta": 3,
+    "tanim": "İnternete veya yerel bir ağa bağlanan her cihazın birbirini bulabilmesi için atanan sayısal kimlik numarasıdır.",
+    "ornek": "Evdeki modemin veya bir web sitesinin barındırıldığı sunucunun internetteki kapı numarası gibidir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git Version Control System",
+    "hafta": 4,
+    "tanim": "Yazılım projelerinde kod üzerinde yapılan değişiklikleri adım adım takip eden ve eski sürümlere dönmeyi sağlayan dağıtık sürüm kontrol sistemidir.",
+    "ornek": "Projede yanlış bir kod yazdığımızda Git sayesinde projeyi bir gün önceki çalışan haline geri alabiliriz."
+  },
+  {
+    "id": 5,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Git kullanan projelerin bulut ortamında saklandığı, paylaşıldığı ve ekip çalışmasının yürütüldüğü çevrimiçi depolama platformudur.",
+    "ornek": "Hazırladığımız bmh231-sozluk deposunu internet üzerinden erişilebilir hale getirmek için GitHub kullanırız."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projede yapılan değişikliklerin açıklayıcı bir mesajla birlikte kalıcı olarak sürüm geçmişine kaydedilmesi işlemidir.",
+    "ornek": "kavramlar.json dosyasını oluşturduktan sonra Commit changes butonuna basarak değişikliği kayıt altına alırız."
+  },
+  {
+    "id": 7,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Web sayfalarının iskeletini oluşturan ve metin, başlık, resim veya bağlantı gibi içeriklerin tarayıcıya tanıtılmasını sağlayan işaretleme dilidir.",
+    "ornek": "Bir web sayfasındaki ana başlıkların ve paragrafların nerede duracağını HTML kodlarıyla belirleriz."
+  },
+  {
+    "id": 8,
+    "terim": "Element",
+    "ingilizce": "HTML Element",
+    "hafta": 5,
+    "tanim": "Açılış etiketi, içerik ve kapanış etiketinden meydana gelen, web sayfasındaki en temel yapı birimidir.",
+    "ornek": "<p>Merhaba Dünya</p> ifadesi başlangıç ve bitiş etiketleriyle birlikte bir paragraf elementidir."
+  },
+  {
+    "id": 9,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 6,
+    "tanim": "HTML ile iskeleti kurulan web sayfalarının renk, yazı tipi, boyut ve sayfa düzeni gibi görsel özelliklerini belirleyen stil dilidir.",
+    "ornek": "Sitedeki başlıkların mavi renkte görünmesini veya arka plan renginin değiştirilmesini CSS ile yaparız."
+  },
+  {
+    "id": 10,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 6,
+    "tanim": "Sayfa içindeki kutuları ve öğeleri yatay veya dikey eksende kolayca hizalamayı ve farklı ekran boyutlarına göre esnetmeyi sağlayan CSS düzen modelidir.",
+    "ornek": "Üst menüdeki bağlantıları tek satırda eşit aralıklarla yan yana dizmek için display: flex kullanılır."
+  },
+  {
+    "id": 11,
+    "terim": "JavaScript",
+    "ingilizce": "JavaScript",
+    "hafta": 7,
+    "tanim": "Web sayfalarına dinamizm ve etkileşim kazandıran, kullanıcı hareketlerine tepki verilmesini sağlayan programlama dilidir.",
+    "ornek": "Bir düğmeye tıklandığında ekranda uyarı penceresi açılması veya arama kutusuna yazılan kelimenin anlık filtrelenmesi JavaScript ile yapılır."
+  },
+  {
+    "id": 12,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 7,
+    "tanim": "Tarayıcının bir HTML belgesini ağaç yapısında nesnelere dönüştürerek JavaScript ile sayfa içeriğine ve stillerine erişmesini sağlayan arayüzdür.",
+    "ornek": "JavaScript koduyla sayfadaki bir başlığın metnini veya rengini anlık olarak değiştirmek için DOM kullanılır."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 9,
+    "tanim": "İnsanların kolayca okuyabileceği ve sistemler arasında veri alışverişi yapmak için kullanılan, anahtar-değer çiftlerinden oluşan hafif veri formatıdır.",
+    "ornek": "Sözlük uygulamasındaki kavramların terim, hafta ve tanım bilgilerini düzenli bir liste halinde tutmak için JSON kullanırız."
+  },
+  {
+    "id": 14,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 9,
+    "tanim": "Farklı yazılım uygulamalarının birbirleriyle iletişim kurmasını ve veri alışverişi yapmasını sağlayan kurallar bütünüdür.",
+    "ornek": "Bir hava durumu sitesinin güncel sıcaklık bilgilerini başka bir servisten çekip ekranda göstermesi API aracılığıyla gerçekleşir."
+  },
+  {
+    "id": 15,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 9,
+    "tanim": "JavaScript kullanarak sunucudan veya dış kaynaklardan sayfa yenilenmeden veri çekmeye yarayan modern tarayıcı arayüzüdür.",
+    "ornek": "kavramlar.json dosyasındaki verileri okuyup web sayfasında listelemek için fetch() fonksiyonunu kullanırız."
+  }
+]
