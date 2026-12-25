@@ -1,0 +1,254 @@
+/* Temel renk degiskenleri (Acik tema) */
+:root {
+  --arka-plan: #f4f6f9;
+  --yuzey: #ffffff;
+  --yazi: #1f2937;
+  --ikincil-yazi: #4b5563;
+  --kenarlik: #d1d5db;
+  --vurgu: #1d4ed8;
+  --vurgu-acik: #dbeafe;
+  --vurgu-yazi: #ffffff;
+  --golge: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Koyu tema renkleri */
+body.koyu-tema {
+  --arka-plan: #111827;
+  --yuzey: #1f2937;
+  --yazi: #f3f4f6;
+  --ikincil-yazi: #9ca3af;
+  --kenarlik: #374151;
+  --vurgu: #3b82f6;
+  --vurgu-acik: #1e3a8a;
+  --vurgu-yazi: #ffffff;
+  --golge: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--arka-plan);
+  color: var(--yazi);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Ust baslik alani */
+.ust-bilgi {
+  background-color: var(--yuzey);
+  border-bottom: 1px solid var(--kenarlik);
+  padding: 1.5rem 5%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.baslik-alani h1 {
+  font-size: 1.75rem;
+  color: var(--vurgu);
+  margin-bottom: 0.25rem;
+}
+
+.baslik-alani p {
+  color: var(--ikincil-yazi);
+  font-size: 0.95rem;
+}
+
+.baslik-alani .yazar {
+  margin-top: 0.25rem;
+  font-weight: 600;
+  color: var(--yazi);
+}
+
+/* Tema degistirme dugmesi */
+.tema-btn {
+  padding: 0.6rem 1.1rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 8px;
+  background-color: var(--yuzey);
+  color: var(--yazi);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tema-btn:hover {
+  border-color: var(--vurgu);
+  color: var(--vurgu);
+}
+
+/* Arac cubugu (Flexbox) */
+.arac-cubugu {
+  width: 90%;
+  max-width: 1200px;
+  margin: 1.5rem auto 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.arama-kutusu {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  flex: 1 1 280px;
+}
+
+.arama-kutusu label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.arama-kutusu input {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 8px;
+  background-color: var(--yuzey);
+  color: var(--yazi);
+  font-size: 0.95rem;
+}
+
+.arama-kutusu input:focus {
+  outline: 2px solid var(--vurgu);
+  border-color: var(--vurgu);
+}
+
+/* Hafta dugmeleri */
+.hafta-dugmeleri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.hafta-btn {
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--kenarlik);
+  border-radius: 20px;
+  background-color: var(--yuzey);
+  color: var(--yazi);
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hafta-btn:hover {
+  border-color: var(--vurgu);
+  color: var(--vurgu);
+}
+
+.hafta-btn.secili {
+  background-color: var(--vurgu);
+  border-color: var(--vurgu);
+  color: var(--vurgu-yazi);
+}
+
+/* Ana icerik ve kart alani (Grid) */
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  flex: 1;
+}
+
+.durum-bilgisi {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ikincil-yazi);
+}
+
+.kart-listesi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+/* Kavram karti */
+.kart {
+  background-color: var(--yuzey);
+  border: 1px solid var(--kenarlik);
+  border-radius: 12px;
+  padding: 1.25rem;
+  box-shadow: var(--golge);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.kart h2 {
+  font-size: 1.2rem;
+  color: var(--yazi);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.kart .ingilizce {
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--ikincil-yazi);
+}
+
+.kart .etiket {
+  align-self: flex-start;
+  background-color: var(--vurgu-acik);
+  color: var(--vurgu);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: 12px;
+}
+
+.kart p {
+  font-size: 0.95rem;
+}
+
+.kart .ornek {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  border-top: 1px dashed var(--kenarlik);
+  font-size: 0.9rem;
+  color: var(--ikincil-yazi);
+}
+
+/* Alt bilgi */
+.alt-bilgi {
+  background-color: var(--yuzey);
+  border-top: 1px solid var(--kenarlik);
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.85rem;
+  color: var(--ikincil-yazi);
+}
+
+/* Mobil uyumluluk (375px ve alti) */
+@media (max-width: 480px) {
+  .ust-bilgi {
+    padding: 1rem 4%;
+  }
+
+  .baslik-alani h1 {
+    font-size: 1.45rem;
+  }
+
+  .arac-cubugu,
+  main {
+    width: 92%;
+  }
+}

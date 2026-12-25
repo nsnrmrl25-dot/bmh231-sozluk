@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sozlugu - Nisanur Meral</title>
+  <link rel="stylesheet" href="stil.css">
+  <script src="betik.js" defer></script>
+</head>
+<body>
+  <header class="ust-bilgi">
+    <div class="baslik-alani">
+      <h1>BMH231 Kavram Sozlugu</h1>
+      <p>Web Programlama dersinde islenen temel kavramlarin aranabilir ve haftaya gore filtrelenebilir sozlugu.</p>
+      <p class="yazar">Hazirlayan: Nisanur Meral | 16008125078</p>
+    </div>
+    <button type="button" id="tema-dugmesi" class="tema-btn">Koyu Tema</button>
+  </header>
+
+  <section class="arac-cubugu" aria-label="Arama ve filtreleme araclari">
+    <div class="arama-kutusu">
+      <label for="arama">Kavram ara:</label>
+      <input type="search" id="arama" placeholder="Ornek: JSON, HTTP, render...">
+    </div>
+
+    <div class="hafta-dugmeleri" role="group" aria-label="Haftaya gore filtrele">
+      <button type="button" class="hafta-btn secili" data-hafta="tumu">Tumu</button>
+      <button type="button" class="hafta-btn" data-hafta="3">Hafta 3</button>
+      <button type="button" class="hafta-btn" data-hafta="4">Hafta 4</button>
+      <button type="button" class="hafta-btn" data-hafta="5">Hafta 5</button>
+      <button type="button" class="hafta-btn" data-hafta="6">Hafta 6</button>
+      <button type="button" class="hafta-btn" data-hafta="7">Hafta 7</button>
+      <button type="button" class="hafta-btn" data-hafta="9">Hafta 9</button>
+      <button type="button" class="hafta-btn" data-hafta="10">Hafta 10</button>
+      <button type="button" class="hafta-btn" data-hafta="11">Hafta 11</button>
+      <button type="button" class="hafta-btn" data-hafta="12">Hafta 12</button>
+    </div>
+  </section>
+
+  <main>
+    <p id="durum-bilgisi" class="durum-bilgisi">Kavramlar yukleniyor...</p>
+    <section id="kart-listesi" class="kart-listesi" aria-live="polite"></section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <p>BMH231 Web Programlama | 16008125078 | 2026</p>
+  </footer>
+</body>
+</html>
