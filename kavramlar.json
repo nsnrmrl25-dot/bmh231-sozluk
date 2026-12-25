@@ -1,0 +1,273 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "Hypertext Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Web tarayicisi ile sunucu arasinda veri ve web sayfalarinin nasil iletilecegini belirleyen temel iletisim kuralidir.",
+    "ornek": "Bir siteye girdigimizde tarayicimiz sunucuya HTTP istegi gonderir ve sunucu da sayfayi geri yollar."
+  },
+  {
+    "id": 2,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 3,
+    "tanim": "Internet uzerindeki herhangi bir web sayfasinin, dosyanin veya kaynagin tam konumunu gosteren benzersiz adrestir.",
+    "ornek": "Tarayicinin adres cubuguna yazdigimiz https://bozok.edu.tr adresi bir URL ornegidir."
+  },
+  {
+    "id": 3,
+    "terim": "IP",
+    "ingilizce": "Internet Protocol Address",
+    "hafta": 3,
+    "tanim": "Internete veya yerel bir aga baglanan her cihazin birbirini bulabilmesi icin atanan sayisal kimlik numarasidir.",
+    "ornek": "Evdeki modemin veya bir web sitesinin barindirildigi sunucunun internetteki kapi numarasi gibidir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git Version Control System",
+    "hafta": 4,
+    "tanim": "Yazilim projelerinde kod uzerinde yapilan degisiklikleri adim adim takip eden ve eski surumlere donmeyi saglayan dagitik surum kontrol sistemidir.",
+    "ornek": "Projede yanlis bir kod yazdigimizda Git sayesinde projeyi bir gun onceki calisan haline geri alabiliriz."
+  },
+  {
+    "id": 5,
+    "terim": "GitHub",
+    "ingilizce": "GitHub",
+    "hafta": 4,
+    "tanim": "Git kullanan projelerin bulut ortaminda saklandigi, paylasildigi ve ekip calismasinin yurutuldugu cevrimici depolama platformudur.",
+    "ornek": "Hazirladigimiz bmh231-sozluk deposunu internet uzerinden erisilebilir hale getirmek icin GitHub kullaniriz."
+  },
+  {
+    "id": 6,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projede yapilan degisikliklerin aciklayici bir mesajla birlikte kalici olarak surum gecmisine kaydedilmesi islemidir.",
+    "ornek": "kavramlar.json dosyasini olusturduktan sonra Commit changes butonuna basarak degisikligi kayit altina aliriz."
+  },
+  {
+    "id": 7,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Web sayfalarinin iskeletini olusturan ve metin, baslik, resim veya baglanti gibi iceriklerin tarayiciya tanitilmasini saglayan isaretleme dilidir.",
+    "ornek": "Bir web sayfasindaki ana basliklarin ve paragraflarin nerede duracagini HTML kodlariyla belirleriz."
+  },
+  {
+    "id": 8,
+    "terim": "Element",
+    "ingilizce": "HTML Element",
+    "hafta": 5,
+    "tanim": "Acilis etiketi, icerik ve kapanis etiketinden meydana gelen, web sayfasindaki en temel yapi birimidir.",
+    "ornek": "<p>Merhaba Dunya</p> ifadesi baslangic ve bitis etiketleriyle birlikte bir paragraf elementidir."
+  },
+  {
+    "id": 9,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 6,
+    "tanim": "HTML ile iskeleti kurulan web sayfalarinin renk, yazi tipi, boyut ve sayfa duzeni gibi gorsel ozelliklerini belirleyen stil dilidir.",
+    "ornek": "Sitedeki basliklarin mavi renkte gorunmesini veya arka plan renginin degistirilmesini CSS ile yapariz."
+  },
+  {
+    "id": 10,
+    "terim": "Flexbox",
+    "ingilizce": "Flexible Box Layout",
+    "hafta": 6,
+    "tanim": "Sayfa icindeki kutulari ve ogeleri yatay veya dikey eksende kolayca hizalamayi ve farkli ekran boyutlarina gore esnetmeyi saglayan CSS duzen modelidir.",
+    "ornek": "Ust menudeki baglantilari tek satirida esit araliklarla yan yana dizmek icin display: flex kullanilir."
+  },
+  {
+    "id": 11,
+    "terim": "JavaScript",
+    "ingilizce": "JavaScript",
+    "hafta": 7,
+    "tanim": "Web sayfalarina dinamizm ve etkilesim kazandiran, kullanici hareketlerine tepki verilmesini saglayan programlama dilidir.",
+    "ornek": "Bir dugmeye tiklandiginda ekranda uyari penceresi acilmasi veya arama kutusuna yazilan kelimenin anlik filtrelenmesi JavaScript ile yapilir."
+  },
+  {
+    "id": 12,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 7,
+    "tanim": "Tarayicinin bir HTML belgesini agac yapisinda nesnelere donusturerek JavaScript ile sayfa icerigine ve stillerine erismesini saglayan arayuzdur.",
+    "ornek": "JavaScript koduyla sayfadaki bir basligin metnini veya rengini anlik olarak degistirmek icin DOM kullanilir."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 9,
+    "tanim": "Insanlarin kolayca okuyabilecegi ve sistemler arasinda veri alisverisi yapmak icin kullanilan, anahtar-deger ciftlerinden olusan hafif veri formatidir.",
+    "ornek": "Sozluk uygulamasindaki kavramlarin terim, hafta ve tanim bilgilerini duzenli bir liste halinde tutmak icin JSON kullaniriz."
+  },
+  {
+    "id": 14,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 9,
+    "tanim": "Farkli yazilim uygulamalarinin birbirleriyle iletisim kurmasini ve veri alisverisi yapmasini saglayan kurallar butunudur.",
+    "ornek": "Bir hava durumu sitesinin guncel sicaklik bilgilerini baska bir servisten cekip ekranda gostermesi API araciligiyla gerceklesir."
+  },
+  {
+    "id": 15,
+    "terim": "Fetch API",
+    "ingilizce": "Fetch API",
+    "hafta": 9,
+    "tanim": "JavaScript kullanarak sunucudan veya dis kaynaklardan sayfa yenilenmeden veri cekmeye yarayan modern tarayici arayuzudur.",
+    "ornek": "kavramlar.json dosyasindaki verileri okuyup web sayfasinda listelemek icin fetch() fonksiyonunu kullaniriz."
+  },
+  {
+    "id": 16,
+    "terim": "Render",
+    "ingilizce": "Rendering",
+    "hafta": 10,
+    "tanim": "Verinin ve sablonun birlestirilerek kullanicinin tarayicida gorecegi HTML ciktisina donusturulmesi islemidir.",
+    "ornek": "Proje listesi verisi ile kart sablonunun birlesip alti kartlik HTML sayfasina donusmesi."
+  },
+  {
+    "id": 17,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucunun bos bir HTML ve JavaScript paketi gonderdigi, sayfa iceriginin ise tarayicida JavaScript calistirilarak uretildigi yontemdir.",
+    "ornek": "Giris yapilarak kullanilan yonetim panelleri veya BOYSIS not giris ekrani."
+  },
+  {
+    "id": 18,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Kullanici sayfayi her istediginde sunucunun veriyi alip HTML'i o anda urettigi ve dolu bir sayfa gonderdigi yontemdir.",
+    "ornek": "Icerigi sik degisen ve arama motorlarinda gorunmesi gereken haber siteleri veya e-ticaret urun sayfalari."
+  },
+  {
+    "id": 19,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "HTML sayfalarinin kullanici istemeden once proje derlenirken bir kez uretilip sunucudan hazir dosya olarak gonderildigi yontemdir.",
+    "ornek": "Icerigi seyrek degisen bloglar, dokumantasyon sayfalari ve kurumsal tanitim siteleri."
+  },
+  {
+    "id": 20,
+    "terim": "Hydration",
+    "ingilizce": "Hydration",
+    "hafta": 10,
+    "tanim": "SSR veya SSG ile sunucudan gelen statik HTML goruntusune tarayicida JavaScript olay dinleyicilerinin baglanarak sayfanin etkilesimli hale getirilmesidir.",
+    "ornek": "Vitrindeki mankenin once yalnizca gorunmesi, can verildiginde hareket edebilmesi."
+  },
+  {
+    "id": 21,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi bir arayuz kutuphanesinin uzerine kurularak render secimi, dosya tabanli yonlendirme ve API rotalari gibi ozellikleri hazir getiren katmandir.",
+    "ornek": "React icin Next.js, Vue icin Nuxt veya icerik odakli siteler icin Astro."
+  },
+  {
+    "id": 22,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Kullanicinin dogrudan gormedigi; gelen istekleri karsilayan, kimlik dogrulayan, is kurallarini uygulayan ve veritabaniyla konusup HTML veya JSON ureten sunucu tarafidir.",
+    "ornek": "Restoranda musterinin gormedigi ama yemegin hazirlandigi mutfak."
+  },
+  {
+    "id": 23,
+    "terim": "Yonlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen HTTP isteginin adresini ve yontemini, o istegi karsilayacak ilgili islevle eslestirme islemidir.",
+    "ornek": "GET /api/kavramlar isteginin kavramlari listeleyen fonksiyona yonlendirilmesi."
+  },
+  {
+    "id": 24,
+    "terim": "Ara Katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen her istekte asil islev calismadan once devreye giren oturum denetimi, kayit tutma veya sikistirma gibi ortak adimlardir.",
+    "ornek": "Bir binanin girisindeki guvenlik kontrol noktasi."
+  },
+  {
+    "id": 25,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabani tablolarini programlama dilindeki nesneler gibi kullanmayi saglayan ve arka planda SQL sorgularini otomatik ureten yapidir.",
+    "ornek": "ASP.NET Core'da Entity Framework Core veya Laravel'de Eloquent kullanilmasi."
+  },
+  {
+    "id": 26,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Uygulama kodunu veri (Model), kullaniciya gosterilen gorunum (View) ve istekleri yonetici denetleyici (Controller) olarak uc goreve ayiran tasarim desenidir.",
+    "ornek": "ASP.NET Core MVC veya Laravel projelerinde veri, ekran ve kontrol mantiginin ayri klasorlerde tutulmasi."
+  },
+  {
+    "id": 27,
+    "terim": "BaaS",
+    "ingilizce": "Backend as a Service",
+    "hafta": 11,
+    "tanim": "Veritabani, kullanici girisi ve dosya depolama gibi backend islevlerini kendi sunucunuzu kurmadan hazir hizmet olarak sunan platformlardir.",
+    "ornek": "Hizli prototip gelistirirken Firebase veya Supabase kullanilmasi."
+  },
+  {
+    "id": 28,
+    "terim": "VTYS",
+    "ingilizce": "DBMS (Database Management System)",
+    "hafta": 12,
+    "tanim": "Veritabanini yoneterek veriyi saklayan, sorgulari calistiran, es zamanli erisimi duzenleyen ve yetki ile yedeklemeyi kontrol eden yazilimdir.",
+    "ornek": "PostgreSQL, MySQL, SQL Server veya MongoDB yazilimlari."
+  },
+  {
+    "id": 29,
+    "terim": "Birincil ve Yabanci Anahtar",
+    "ingilizce": "Primary Key & Foreign Key",
+    "hafta": 12,
+    "tanim": "Birincil anahtar her satiri tek basina tanimlayan benzersiz sutundur; yabanci anahtar ise baska bir tablonun birincil anahtarini gostererek tablolar arasinda iliski kurar.",
+    "ornek": "kavramlar tablosunda id birincil anahtar, haftalar tablosuna baglanan hafta_no ise yabanci anahtardir."
+  },
+  {
+    "id": 30,
+    "terim": "CRUD",
+    "ingilizce": "Create, Read, Update, Delete",
+    "hafta": 12,
+    "tanim": "Bir veritabanindaki dort temel veri islemini (ekleme, okuma, guncelleme, silme) ifade eden kisaltmadir.",
+    "ornek": "SQL'de INSERT, SELECT, UPDATE ve DELETE komutlarinin kullanilmasi."
+  },
+  {
+    "id": 31,
+    "terim": "ACID",
+    "ingilizce": "Atomicity, Consistency, Isolation, Durability",
+    "hafta": 12,
+    "tanim": "Iliskisel veritabanlarinda islemlerin bolunmez, tutarli, yalitilmis ve kalici olmasini garanti eden dort temel ozelliktir.",
+    "ornek": "Banka havalesinde elektrik kesilse bile paranin iki hesap arasinda kaybolmamasi."
+  },
+  {
+    "id": 32,
+    "terim": "NoSQL",
+    "ingilizce": "Not Only SQL",
+    "hafta": 12,
+    "tanim": "Veriyi klasik tablolar yerine dokuman, anahtar-deger, genis sutun veya cizge gibi esnek semali bicimlerde saklayan veritabanlarinin ortak adidir.",
+    "ornek": "JSON benzeri belgeler icin MongoDB veya onbellek ve oturum verisi icin Redis."
+  },
+  {
+    "id": 33,
+    "terim": "SQL Enjeksiyonu",
+    "ingilizce": "SQL Injection",
+    "hafta": 12,
+    "tanim": "Kullanici girdisinin kontrol edilmeden dogrudan SQL sorgusuna eklenmesi sonucu saldirganin sorgunun anlamini degistirip yetkisiz veri okumasi veya silmesidir.",
+    "ornek": "Onlemek icin parametreli sorgular veya ORM kullanilmasi."
+  }
+
+
+
+
+
+
+
+]

@@ -1,15 +1,15 @@
-// HTML'deki ilgili elemanlari sec
+
 const kartListesi = document.getElementById("kart-listesi");
 const durumBilgisi = document.getElementById("durum-bilgisi");
 const aramaKutusu = document.getElementById("arama");
 const haftaDugmeleri = document.querySelectorAll(".hafta-btn");
 const temaDugmesi = document.getElementById("tema-dugmesi");
 
-// Uygulamanin durumu (tum kavramlar ve secili hafta)
+
 let tumKavramlar = [];
 let seciliHafta = "tumu";
 
-// 1. Veriyi JSON dosyasindan cek (async/await + response.ok + try/catch)
+
 async function kavramlariYukle() {
   durumBilgisi.textContent = "Kavramlar yukleniyor...";
 
@@ -27,7 +27,7 @@ async function kavramlariYukle() {
   }
 }
 
-// 2. Verilen listeyi ekrana kart olarak ciz (createElement + textContent)
+
 function kartlariCiz(liste) {
   kartListesi.innerHTML = "";
 
@@ -73,7 +73,7 @@ function kartlariCiz(liste) {
   });
 }
 
-// 3. Arama ve hafta filtresini birlikte uygula
+
 function filtreleVeCiz() {
   const aranan = aramaKutusu.value.trim().toLocaleLowerCase("tr");
 
@@ -94,10 +94,10 @@ function filtreleVeCiz() {
   kartlariCiz(filtrelenmis);
 }
 
-// 4. Arama kutusu olayi
+
 aramaKutusu.addEventListener("input", filtreleVeCiz);
 
-// 5. Hafta dugmeleri olaylari
+
 haftaDugmeleri.forEach((dugme) => {
   dugme.addEventListener("click", () => {
     haftaDugmeleri.forEach((d) => d.classList.remove("secili"));
@@ -108,11 +108,10 @@ haftaDugmeleri.forEach((dugme) => {
   });
 });
 
-// 6. Ek ozellik: Acik / Koyu tema dugmesi
+
 temaDugmesi.addEventListener("click", () => {
   const koyuMu = document.body.classList.toggle("koyu-tema");
   temaDugmesi.textContent = koyuMu ? "Acik Tema" : "Koyu Tema";
 });
 
-// Sayfa acildiginda kavramlari yukle
 kavramlariYukle();

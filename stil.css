@@ -179,7 +179,7 @@ main {
   gap: 1.25rem;
 }
 
-/* Kavram karti */
+
 .kart {
   background-color: var(--yuzey);
   border: 1px solid var(--kenarlik);
@@ -227,7 +227,7 @@ main {
   color: var(--ikincil-yazi);
 }
 
-/* Alt bilgi */
+
 .alt-bilgi {
   background-color: var(--yuzey);
   border-top: 1px solid var(--kenarlik);
@@ -237,7 +237,6 @@ main {
   color: var(--ikincil-yazi);
 }
 
-/* Mobil uyumluluk (375px ve alti) */
 @media (max-width: 480px) {
   .ust-bilgi {
     padding: 1rem 4%;
